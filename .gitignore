@@ -1,0 +1,33 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Credentials (安全起見)
+*.key
+*.pem
+*.p12
+*.pfx
+.env
+secrets/
+
+# Jenkins workspace
+workspace/
+builds/
+
+# QSE output (如果有本地測試)
+qse-results/
+output/
